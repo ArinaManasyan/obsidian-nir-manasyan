@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "05_Output/Тезисы для выступления и отчета НИР.md",
+                "file": "00_Inbox/Подборка статей из немецких СМИ.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Тезисы для выступления и отчета НИР"
+              "title": "Подборка статей из немецких СМИ"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "05_Output/Тезисы для выступления и отчета НИР.md",
+                "file": "00_Inbox/Подборка статей из немецких СМИ.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "05_Output/Тезисы для выступления и отчета НИР.md",
+                "file": "00_Inbox/Подборка статей из немецких СМИ.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "05_Output/Тезисы для выступления и отчета НИР.md",
+                "file": "00_Inbox/Подборка статей из немецких СМИ.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -191,10 +191,10 @@
   },
   "active": "2d766e99732969ec",
   "lastOpenFiles": [
-    "README.md",
-    "05_Output/Тезисы для выступления и отчета НИР.md",
-    "04_Drafts/Черновик введения.md",
     "03_Projects/План работы НИР.md",
+    "05_Output/Тезисы для выступления и отчета НИР.md",
+    "README.md",
+    "04_Drafts/Черновик введения.md",
     "02_Notes/Формирование образа актора через метафору.md",
     "02_Notes/Метафоры стихии и давления в СМИ.md",
     "02_Notes/Милитарные метафоры в немецком медиадискурсе.md",
